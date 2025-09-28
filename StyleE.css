@@ -1,0 +1,90 @@
+body {
+  font-family: "Manrope", sans-serif;
+  background: linear-gradient(135deg, #95dcf0, #308dff);
+  color: rgb(255, 241, 230);
+  margin: 0;
+  padding: 0;
+  flex-direction: column;
+  align-items: center;
+}
+
+div{
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+button {
+  background: linear-gradient(135deg, #a2fae8, #00ffcc);
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 12px rgba(0, 255, 204, 0.8);
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 18px rgba(0, 255, 204, 1);
+}
+
+
+h1 {
+  font-family: "Manrope", sans-serif;
+  font-size: 2.5rem;
+  text-align: center;
+  color:rgb(0, 117, 39);
+}
+
+h2 {
+  font-size: medium;
+  text-align: center;
+  color: rgb(0, 117, 39);
+}
+
+input {
+  padding: 10px;
+  margin: 2px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #95dcf0;
+  scale: 10px;
+}
+
+ input#pesquisar-aluno {
+  padding: 20px;
+  margin: 2px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background-color: #95dcf0;
+  scale: 60px;
+  font-size: smaller;
+}
+
+.Apresentacao{
+  background-color: #007ac0;
+  color:rgb(255, 241, 230);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin: 10px;
+  padding: 10px;
+  transition: transform 0.2s;
+}
+
+.Apresentacao:hover{
+  transform: scale(1.05);
+  background-color:rgb(255, 241, 230);
+  color: #007ac0;
+}
